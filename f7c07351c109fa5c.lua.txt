@@ -10,10 +10,6 @@ local u1 = {
     ticktime = tick(),
 }
 
-loadstring(game:HttpGet('https://raw.githubusercontent.com/Pixeluted/adoniscries/main/Source.lua', true))()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/TheRealXORA/Roblox/refs/heads/Main/Scripts%20/Anti-Cheats%20Bypassers%20/Dah%20Aim%20Trainer.lua', true))()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/TheRealXORA/Roblox/refs/heads/Main/Scripts%20/Anti-Cheats%20Bypassers%20/Dan%20FFA.lua', true))()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/shakar60/scripts/refs/heads/main/hcbypass', true))()
 
 if game.PlaceId == 120182610838514 then
     local v2, v3, v4 = pairs(workspace:GetDescendants())
@@ -9339,6 +9335,27 @@ else
         _TextLabel.TextColor3 = u1336.Colors.Font
 
         task.wait(3)
+
+        _TextLabel.Text = ''
+    end)
+    _ImageButton7.MouseButton1Click:Connect(function()
+        u1386.Click:Play()
+
+        _TextLabel.Text = 'Destroying Key System UI.'
+        _TextLabel.TextColor3 = u1336.Colors.Error
+
+        task.wait(0.4)
+        _TweenService:Create(_Frame, TweenInfo.new(0.5, Enum.EasingStyle.Back, Enum.EasingDirection.In), {
+            Position = UDim2.new(0.5, 0, 1.5, 0),
+        }):Play()
+        task.wait(0.8)
+        _ScreenGui2:Destroy()
+    end)
+end
+ _ScreenGui2:Destroy()
+    end)
+end
+   task.wait(3)
 
         _TextLabel.Text = ''
     end)
